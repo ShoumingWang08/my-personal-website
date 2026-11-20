@@ -10,7 +10,21 @@ export default function Home() {
         {posts.sections.map((section) => (
           <article key={section.title}>
             <h2 className="text-xl font-semibold">{section.title}</h2>
-            <p className="mt-2 text-neutral-700">{section.body}</p>
+            {"body" in section && (
+              <p className="mt-2 text-neutral-700">{section.body}</p>
+            )}
+            {"links" in section && section.links && (
+              <ul className="mt-2 space-y-1">
+                {section.links.map((link) => (
+                  <li key={link.label}>
+                    {link.label}:{" "}
+                    <a href={link.url} target="_blank" rel="noreferrer" className="underline">
+                      {link.username}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
           </article>
         ))}
       </section>

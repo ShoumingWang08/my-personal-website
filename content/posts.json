@@ -9,6 +9,26 @@
     {
       "title": "Education",
       "body": "I am a freshman at Rutgers Honors College studying computer science."
+    },
+    {
+      "title": "Links",
+      "links": [
+        {
+          "label": "Instagram",
+          "username": "mattwang08",
+          "url": "https://www.instagram.com/mattwang08"
+        },
+        {
+          "label": "GitHub",
+          "username": "ShoumingWang08",
+          "url": "https://github.com/ShoumingWang08"
+        },
+        {
+          "label": "LinkedIn",
+          "username": "www.linkedin.com/in/shouming-wang-3b71673a4",
+          "url": "https://www.linkedin.com/in/shouming-wang-3b71673a4"
+        }
+      ]
     }
   ]
 }
