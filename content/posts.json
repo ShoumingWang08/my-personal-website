@@ -1,0 +1,14 @@
+{
+  "title": "Matt's Personal Website",
+  "description": "A little about me, what I enjoy, and where to find me.",
+  "sections": [
+    {
+      "title": "Hobbies",
+      "body": "I love playing basketball. I've been playing ever since I was young and I enjoy the countless aspects of the game."
+    },
+    {
+      "title": "Education",
+      "body": "I am a freshman at Rutgers Honors College studying computer science."
+    }
+  ]
+}
