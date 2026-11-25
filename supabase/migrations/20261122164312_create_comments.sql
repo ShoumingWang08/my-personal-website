@@ -25,3 +25,6 @@ create policy "Anyone can add a comment"
   on public.comments for insert
   to anon, authenticated
   with check (true);
+
+-- Newer Supabase projects don't auto-grant table access to the API roles.
+grant select, insert on public.comments to anon, authenticated;
