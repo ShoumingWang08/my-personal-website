@@ -1,4 +1,6 @@
 import posts from "@/content/posts.json";
+import { CommentSection } from "@/app/components/comment-section";
+import { slugify } from "@/lib/comments";
 
 export default function Home() {
   return (
@@ -40,6 +42,9 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+          )}
+          {"body" in section && (
+            <CommentSection postSlug={slugify(section.title)} />
           )}
         </article>
       ))}
