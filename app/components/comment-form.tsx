@@ -18,6 +18,14 @@ export function CommentForm({ postSlug }: { postSlug: string }) {
       <input type="hidden" name="postSlug" value={postSlug} />
       <input
         type="text"
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="hidden"
+      />
+      <input
+        type="text"
         name="authorName"
         required
         maxLength={50}

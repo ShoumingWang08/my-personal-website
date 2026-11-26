@@ -13,6 +13,11 @@ export async function addComment(
   _prev: CommentFormState,
   formData: FormData,
 ): Promise<CommentFormState> {
+  // Honeypot: real users never see or fill this field.
+  if (formData.get("website")) {
+    return { ok: true, message: "Thanks for your comment!" };
+  }
+
   const postSlug = String(formData.get("postSlug") ?? "").trim();
   const authorName = String(formData.get("authorName") ?? "").trim();
   const body = String(formData.get("body") ?? "").trim();
